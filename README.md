@@ -16,11 +16,7 @@ I will add the sample bouquets through the Django shell.
 
 ## Current progress
 
-- Created the Django project and virtual environment.
-- Installed Django.
-- Set up the project configuration in the config folder.
-- Saved the dependencies in requirements.txt.
-- Added a .gitignore file.
+I followed the tutorial from our lab materials to create and register the shop app. Then I added the first view, connected the URLs and checked that /shop/ shows the welcome message.
 
 ## First demo
 
