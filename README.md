@@ -16,7 +16,10 @@ I will add the sample bouquets through the Django shell.
 
 ## Current progress
 
-I added the Category and Bouquet models and linked them with a foreign key, following the approach from our lab materials. I also installed Pillow for bouquet images and applied the migrations to create the database tables.
+I added a category and two sample bouquets through the Django shell,
+following the approach from our lab materials. I checked that the
+records were saved and linked to the category. I also saved the demo
+data in a JSON fixture so it can be loaded on another computer.
 
 ## First demo
 
@@ -86,6 +89,64 @@ JavaScript for form validation.
 5. Add sample bouquets through the Django shell.
 6. Build the catalogue and bouquet details templates.
 7. Add CSS and adjust the layout for mobile screens.
+
+## How to run
+
+Python 3.12 or newer is required.
+
+1. Clone or download this repository.
+2. Open a terminal in the project folder, where manage.py is located.
+
+### Create and activate a virtual environment
+
+On macOS / Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+On Windows (Command Prompt):
+
+```bat
+py -m venv .venv
+.venv\Scripts\activate
+```
+
+### Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Create the database tables
+
+```bash
+python manage.py migrate
+```
+
+### Load the sample data
+
+```bash
+python manage.py loaddata demo_data
+```
+
+This adds one category and two sample bouquets.
+
+### Start the server
+
+```bash
+python manage.py runserver
+```
+
+Open http://127.0.0.1:8000/shop/ in your browser.
+
+The page currently shows a welcome message. The sample bouquets
+are stored in the database, but are not displayed on the page yet.
+
+To stop the server, press Control + C.
+
+
 
 This is my starting plan which I will try to finish till 31st of December, 2026. Some details may change while I work
 on the project and learn more about Django.
