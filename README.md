@@ -4,6 +4,24 @@ I want to make a small flower shop website using Django.
 I will start with a simple demo with just a few bouquets.
 I do not have the full plan yet, so I will add more features step by step.
 
+## Updated plan
+
+I changed the order of implementation a little.
+I will first set up the shop app, its URLs and a basic view.
+Then I will add the database models and connect them to the
+catalogue and details templates.
+
+The first demo will not include an admin panel.
+I will add the sample bouquets through the Django shell.
+
+## Current progress
+
+- Created the Django project and virtual environment.
+- Installed Django.
+- Set up the project configuration in the config folder.
+- Saved the dependencies in requirements.txt.
+- Added a .gitignore file.
+
 ## First demo
 
 For the first version, I want to add:
@@ -55,7 +73,7 @@ At first, one order will contain one type of bouquet.
 ## Tools
 
 - Python and Django for the website logic.
-- SQLite for the database. (Not sure yet, but Django supports it)
+- SQLite for the database. 
 - Django Templates and HTML for the pages.
 - CSS for styling.
 - Git and GitHub to save my progress.
@@ -65,13 +83,17 @@ JavaScript for form validation.
 
 ## Small steps
 
-1. Create the Django project and the shop app.
-2. Add the Category and Bouquet models and run migrations.
-3. Add a few bouquets to the database.
-4. Create the bouquet list page.
-5. Create the bouquet details page.
-6. Add simple styles and check the pages on a phone.
-7. Later, start working on users and orders.
+1. Create and register the shop app.
+2. Connect the URLs and add the first view.
+3. Create the Category and Bouquet models.
+4. Create and apply migrations.
+5. Add sample bouquets through the Django shell.
+6. Build the catalogue and bouquet details templates.
+7. Add CSS and adjust the layout for mobile screens.
 
 This is my starting plan which I will try to finish till 31st of December, 2026. Some details may change while I work
 on the project and learn more about Django.
+
+## AI Use
+
+help with the wording of this README.
