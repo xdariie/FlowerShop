@@ -16,10 +16,10 @@ I will add the sample bouquets through the Django shell.
 
 ## Current progress
 
-I added a category and two sample bouquets through the Django shell,
-following the approach from our lab materials. I checked that the
-records were saved and linked to the category. I also saved the demo
-data in a JSON fixture so it can be loaded on another computer.
+I added an HTML template for the shop page, following the Django
+Templates lab materials. The view gets the bouquets from the database
+and passes them to the template. The page now shows each bouquet's
+name, description, category, price and availability.
 
 ## First demo
 
@@ -141,8 +141,7 @@ python manage.py runserver
 
 Open http://127.0.0.1:8000/shop/ in your browser.
 
-The page currently shows a welcome message. The sample bouquets
-are stored in the database, but are not displayed on the page yet.
+The shop page displays the bouquets stored in the database.
 
 To stop the server, press Control + C.
 

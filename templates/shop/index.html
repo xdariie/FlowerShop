@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Shop</title>
+</head>
+<body>
+    <header>
+        <h1>Flower Shop</h1>
+        <p>Our bouquet collection</p>
+    </header>
+
+    <main>
+        <h2>Available bouquets</h2>
+
+        {% for bouquet in bouquets %}
+            <article>
+                <h3>{{ bouquet.name }}</h3>
+                <p>{{ bouquet.description }}</p>
+                <p>Category: {{ bouquet.category.name }}</p>
+                <p>Price: {{ bouquet.price|floatformat:2 }}</p>
+
+                {% if bouquet.is_available %}
+                    <p>Available</p>
+                {% else %}
+                    <p>Currently unavailable</p>
+                {% endif %}
+            </article>
+        {% empty %}
+            <p>There are no bouquets yet.</p>
+        {% endfor %}
+    </main>
+
+    <footer>
+        <p>Flower Shop WebApplication Django project</p>
+    </footer>
+</body>
+</html>

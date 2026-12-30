@@ -1,5 +1,8 @@
-from django.http import HttpResponse
+from django.shortcuts import render
+from .models import Bouquet
 
 
 def index(request):
-    return HttpResponse("Welcome to the Flower Shop!")
+    bouquets = Bouquet.objects.all()
+    context = {"bouquets": bouquets}
+    return render(request, "shop/index.html", context)
