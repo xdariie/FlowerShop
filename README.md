@@ -16,7 +16,7 @@ I will add the sample bouquets through the Django shell.
 
 ## Current progress
 
-I followed the tutorial from our lab materials to create and register the shop app. Then I added the first view, connected the URLs and checked that /shop/ shows the welcome message.
+I added the Category and Bouquet models and linked them with a foreign key, following the approach from our lab materials. I also installed Pillow for bouquet images and applied the migrations to create the database tables.
 
 ## First demo
 
