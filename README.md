@@ -16,10 +16,10 @@ I will add the sample bouquets through the Django shell.
 
 ## Current progress
 
-I added an HTML template for the shop page, following the Django
-Templates lab materials. The view gets the bouquets from the database
-and passes them to the template. The page now shows each bouquet's
-name, description, category, price and availability.
+I added simple pink styling in a separate CSS file. I used class
+selectors, spacing and borders, following the examples from our CSS
+labs. The bouquets are displayed in two columns, changing to one
+column on smaller screens.
 
 ## First demo
 
@@ -153,3 +153,4 @@ on the project and learn more about Django.
 ## AI Use
 
 help with the wording of this README.
+fixing some bugs and errors.

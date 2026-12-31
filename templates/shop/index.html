@@ -1,39 +1,57 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flower Shop</title>
+    <link rel="stylesheet" href="{% static 'shop/style.css' %}">
 </head>
 <body>
-    <header>
-        <h1>Flower Shop</h1>
-        <p>Our bouquet collection</p>
+    <header class="site-header">
+        <div class="container">
+            <h1>Flower Shop</h1>
+            <p>Our bouquet collection</p>
+        </div>
     </header>
 
-    <main>
-        <h2>Available bouquets</h2>
+    <main class="container">
+        <h2>Our bouquets</h2>
 
-        {% for bouquet in bouquets %}
-            <article>
-                <h3>{{ bouquet.name }}</h3>
-                <p>{{ bouquet.description }}</p>
-                <p>Category: {{ bouquet.category.name }}</p>
-                <p>Price: {{ bouquet.price|floatformat:2 }}</p>
+        <div class="bouquet-grid">
+            {% for bouquet in bouquets %}
+                <article class="bouquet-card">
+                    <p class="bouquet-category">
+                        {{ bouquet.category.name }}
+                    </p>
 
-                {% if bouquet.is_available %}
-                    <p>Available</p>
-                {% else %}
-                    <p>Currently unavailable</p>
-                {% endif %}
-            </article>
-        {% empty %}
-            <p>There are no bouquets yet.</p>
-        {% endfor %}
+                    <h3>{{ bouquet.name }}</h3>
+                    <p>{{ bouquet.description }}</p>
+
+                    <p class="bouquet-price">
+                        Price: {{ bouquet.price|floatformat:2 }}
+                    </p>
+
+                    {% if bouquet.is_available %}
+                        <p class="status status-available">
+                            Available
+                        </p>
+                    {% else %}
+                        <p class="status status-unavailable">
+                            Currently unavailable
+                        </p>
+                    {% endif %}
+                </article>
+            {% empty %}
+                <p>There are no bouquets yet.</p>
+            {% endfor %}
+        </div>
     </main>
 
-    <footer>
-        <p>Flower Shop WebApplication Django project</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>Flower Shop WebApplication Django project</p>
+        </div>
     </footer>
 </body>
 </html>
