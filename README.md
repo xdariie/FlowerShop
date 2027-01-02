@@ -16,10 +16,10 @@ I will add the sample bouquets through the Django shell.
 
 ## Current progress
 
-I added simple pink styling in a separate CSS file. I used class
-selectors, spacing and borders, following the examples from our CSS
-labs. The bouquets are displayed in two columns, changing to one
-column on smaller screens.
+I added a separate page for each bouquet, following the example
+from our Django Templates lab. Bouquet names in the catalogue now
+link to their details pages. I also moved the shared page layout
+into a base template and added a link back to the catalogue.
 
 ## First demo
 

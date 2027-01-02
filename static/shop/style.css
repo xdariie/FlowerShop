@@ -89,6 +89,14 @@ main {
     background-color: #f5cad6;
 }
 
+a {
+    color: #8a3451;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
 /* phone */
 
 @media (max-width: 40rem) {
